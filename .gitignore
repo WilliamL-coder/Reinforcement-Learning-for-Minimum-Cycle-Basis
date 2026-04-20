@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.class
+
+# Environment
+venv/
+venv_mcb_rl_1/
+
+# Data
+data/
+results/
+
+# Checkpoints
+checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
